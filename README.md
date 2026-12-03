@@ -1,68 +1,134 @@
-# Hi there, I'm Arpit Srivastava 👋🏻
+# Hey, I'm Arpit Srivastava 👋🏻
 
-### 🚀 CSE Undergraduate | Technical Lead | AI/ML & Full-Stack Developer
+### Software Developer | Project Lead | CSE (AI/ML) Undergraduate
 
-CSE undergraduate focused on software engineering, AI/ML, and building practical software products from idea to implementation.
+I'm a Computer Science undergraduate at **IILM University**, passionate about software engineering, backend development, and building technology-driven products.
 
-I enjoy working across the stack — from **system architecture** and **backend development** to **data engineering**, **machine learning**, and **product engineering**.
+I enjoy turning ideas into working software — from designing system architecture and developing backend services to integrating machine learning models into real-world applications.
+
+My long-term goal is to become a strong software engineer, build impactful products, and eventually create technology businesses of my own.
 
 ---
 
-### 🛠️ Tech Stack & Capabilities
+## 👨🏻‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science & Engineering (AI/ML).
+- 💻 Primarily focused on **Java, Data Structures & Algorithms, and Backend Engineering**.
+- 🏗️ Interested in scalable systems, APIs, databases, and software architecture.
+- 🤖 Exploring Machine Learning, AI integration, and Computer Vision.
+- 🚀 Enjoy leading projects and collaborating with teams to turn ideas into functional products.
+
+---
+
+## 🛠️ Tech Stack
 
 **Languages**
 
-- Java
-- Python
-- JavaScript
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Development & Backend**
+**Frontend & Backend**
 
-- React
-- Node.js
-- Express.js
-- REST APIs
-- MongoDB
-- SQL
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-**AI / ML & Computer Vision**
+**Databases & Machine Learning**
 
-- Machine Learning
-- OpenCV
-- MediaPipe
-- PyTorch
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-**Tools & IDEs**
+**IDEs & Development Tools**
 
-- Git & GitHub
-- WebStorm
-- PyCharm
-- IntelliJ IDEA
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+![WebStorm](https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white)
 
----
+**Version Control**
 
-### 🚀 What I'm Building
-
-- ⚡ **ORBIQ:** A modern productivity workspace built around task management, analytics, subscriptions, and an AI-ready architecture.
-- 👁️ **FocusGuard Vision:** An AI-powered desktop application for real-time focus monitoring using computer vision with OpenCV & MediaPipe.
-- 🛡️ **Enterprise Fraud Intelligence Platform:** Exploring machine learning for financial risk assessment and fraud detection.
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-### 🎯 Currently Focused On
+## 🚀 Featured Projects
 
-- 💡 Data Structures & Algorithms
-- 🏗️ Backend Development & System Design
-- 🧠 AI/ML Engineering & Model Integration
-- 📦 Building production-oriented software
+### ⚡ [ORBIQ](https://github.com/ArpitVentures/orbiq-by-arpit)
+**Modern Productivity Workspace | Full-Stack SaaS**
+
+Building a productivity platform with task management, analytics, calendar, authentication, subscription management, and an AI-oriented architecture.
+
+**Stack:** React, Node.js, Express.js, MongoDB, JWT, Razorpay.
+
+### 🛡️ FraudShield
+**Machine Learning-Based Financial Risk Assessment & Fraud Detection**
+
+Project Lead of a collaborative project developing a financial risk assessment and fraud detection framework. The application integrates two independent Random Forest pipelines for transaction fraud detection and credit delinquency prediction.
+
+**Stack:** Python, FastAPI, scikit-learn, React, PostgreSQL.
+
+### 🔐 [DevPulse AI](https://github.com/ArpitVentures/DevPulse-AI)
+**AI-Powered Security Analysis Platform**
+
+Exploring the intersection of artificial intelligence and software security through an AI-driven security analysis platform.
+
+### 👁️ [FocusGuard Vision](https://github.com/ArpitVentures/focus-guard-vision)
+**Computer Vision-Based Focus Monitoring**
+
+A computer vision application using facial landmarks, eye movement analysis, and head pose estimation to monitor focus.
+
+**Stack:** Python, OpenCV, MediaPipe, PyTorch, PyQt6.
+
+### ☕ [Java Expense Tracker](https://github.com/ArpitVentures/Java-Expense-Tracker)
+**Java Application Development**
+
+A Java-based expense tracking project focused on applying programming fundamentals and application development concepts.
 
 ---
 
-### 📫 Connect With Me
+## 🎯 What I'm Currently Working On
 
-**Email:** [geniusbillionairearpit@gmail.com](mailto:geniusbillionairearpit@gmail.com)  
-**LinkedIn:** [Arpit Srivastava](https://linkedin.com/in/arpit-srivastava-wd)
+- Strengthening problem-solving skills through Data Structures & Algorithms.
+- Deepening my Java knowledge and exploring Spring Boot.
+- Learning backend engineering and system design.
+- Building practical software products and improving their architecture.
+- Exploring applied AI/ML and model integration.
 
 ---
 
-> *Build. Learn. Iterate. Repeat.* 🚀
+## 🧭 My Development Journey
+
+I believe in learning by building, understanding the fundamentals, and continuously improving the quality of my work.
+
+**Currently Exploring**
+- ☕ Java & Object-Oriented Programming
+- 🧩 Data Structures & Algorithms
+- ⚙️ Backend Engineering & Spring Boot
+- 🏗️ System Design & Database Architecture
+- 🤖 Practical AI/ML Applications
+
+**My Approach**
+
+- Build projects that solve meaningful problems.
+- Focus on clean, maintainable, and scalable code.
+- Learn the engineering principles behind the technologies I use.
+- Collaborate, experiment, and improve through feedback.
+---
+
+## 🫱🏻‍🫲🏻 Let's Connect
+
+I'm always open to discussing software engineering, backend development, AI/ML, and exciting opportunities.
+
+- 📧 **Professional Email:** [geniusbillionairearpit@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=geniusbillionairearpit%40gmail.com)
+- 💼 **LinkedIn:** [Arpit Srivastava](https://linkedin.com/in/arpit-srivastava-wd)
+- 🌐 **Portfolio:** [Visit My Portfolio](https://arpit-srivastava-real-portfolio.vercel.app/)
+- 🐙 **GitHub:** [@ArpitVentures](https://github.com/ArpitVentures)
+
+---
+
+> *Think. Build. Break. Learn. Repeat.* 🚀
